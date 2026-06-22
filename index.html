@@ -47,7 +47,6 @@
 
   a { color: inherit; text-decoration: none; }
 
-  /* NAV */
   nav {
     position: sticky; top: 0; z-index: 100;
     background: rgba(247,249,251,0.92);
@@ -72,7 +71,6 @@
   }
   .nav-links a:hover { color: var(--accent); }
 
-  /* HERO */
   .hero {
     min-height: 92vh;
     display: flex; align-items: center;
@@ -150,7 +148,6 @@
   }
   .btn-outline:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-light); }
 
-  /* Hero decoration */
   .hero-visual {
     position: absolute; right: 0; top: 50%;
     transform: translateY(-50%);
@@ -160,7 +157,6 @@
   }
   .hero-visual svg { width: 100%; height: 100%; }
 
-  /* SECTIONS */
   section {
     padding: 5rem 2rem;
     max-width: 1100px; margin: 0 auto;
@@ -187,7 +183,6 @@
     font-family: 'Inter', sans-serif;
   }
 
-  /* ABOUT */
   .about-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -238,7 +233,6 @@
   .stat-card.green { border-left: 3px solid var(--green); }
   .stat-card.accent { border-left: 3px solid var(--accent); }
 
-  /* SKILLS */
   .skills-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -284,7 +278,6 @@
     border-color: #C3DDD4;
   }
 
-  /* PROJECT */
   .project-card {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -339,7 +332,6 @@
     border: 1px solid #FDDFA0;
   }
 
-  /* ACHIEVEMENTS */
   .achievements-list { display: flex; flex-direction: column; gap: 1rem; }
   .achievement-item {
     background: var(--surface);
@@ -368,16 +360,13 @@
     font-size: 0.83rem; color: var(--text-muted);
   }
 
-  /* CONTACT */
   .contact-section {
     background: var(--cloud-900);
     margin-top: 2rem;
     padding: 5rem 2rem;
     text-align: center;
   }
-  .contact-inner {
-    max-width: 600px; margin: 0 auto;
-  }
+  .contact-inner { max-width: 600px; margin: 0 auto; }
   .contact-section h2 {
     font-family: 'Space Grotesk', sans-serif;
     font-size: 2.2rem; font-weight: 700;
@@ -401,8 +390,7 @@
     transition: all 0.2s;
   }
   .contact-link.github {
-    background: rgba(255,255,255,0.1);
-    color: #fff;
+    background: rgba(255,255,255,0.1); color: #fff;
     border: 1px solid rgba(255,255,255,0.15);
   }
   .contact-link.github:hover { background: rgba(255,255,255,0.18); }
@@ -427,7 +415,6 @@
   }
   footer p { font-size: 0.8rem; color: rgba(255,255,255,0.3); }
 
-  /* Divider */
   .section-divider {
     max-width: 1100px; margin: 0 auto;
     height: 1px; background: var(--border);
@@ -447,7 +434,6 @@
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <div class="nav-brand">DR</div>
   <div class="nav-links">
@@ -459,15 +445,12 @@
   </div>
 </nav>
 
-<!-- HERO -->
 <div style="max-width:1100px; margin:0 auto; position:relative; overflow:hidden;">
   <section class="hero" style="padding-top:6rem; padding-bottom:6rem; max-width:none;">
     <div class="hero-content">
       <div class="hero-eyebrow">DevOps · Cloud · AWS · Student</div>
       <h1>Hi, I'm<br/><span>Deepika R</span></h1>
-      <p class="hero-sub">
-        A curious IT student exploring the world of cloud infrastructure and DevOps. Learning to build systems that scale, monitor, and automate — one deployment at a time.
-      </p>
+      <p class="hero-sub">A curious IT student exploring the world of cloud infrastructure and DevOps. Learning to build systems that scale, monitor, and automate — one deployment at a time.</p>
       <div class="hero-badges">
         <span class="badge primary">AWS</span>
         <span class="badge primary">Grafana</span>
@@ -484,8 +467,6 @@
         <a href="#project" class="btn btn-outline">View project →</a>
       </div>
     </div>
-
-    <!-- Cloud decoration -->
     <div class="hero-visual">
       <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="200" cy="200" r="180" stroke="#2E86C1" stroke-width="1"/>
@@ -509,7 +490,6 @@
   </section>
 </div>
 
-<!-- ABOUT -->
 <div class="section-divider"></div>
 <section id="about">
   <div class="section-label" data-num="01 —"><span>About me</span></div>
@@ -543,8 +523,6 @@
 </section>
 
 <div class="section-divider"></div>
-
-<!-- SKILLS -->
 <section id="skills">
   <div class="section-label" data-num="02 —"><span>Skills & tools</span></div>
   <div class="skills-grid">
@@ -561,7 +539,7 @@
       <div class="skill-group-title"><span class="dot green"></span>Monitoring & Data</div>
       <div class="skill-tags">
         <span class="skill-tag green">Grafana</span>
-        <span class="skill-tag green">MySQL</span>
+        <span class="skill-tag green">MySQL <span style="font-size:0.72rem;opacity:0.7">(basics)</span></span>
       </div>
     </div>
     <div class="skill-group">
@@ -583,8 +561,6 @@
 </section>
 
 <div class="section-divider"></div>
-
-<!-- PROJECT -->
 <section id="project">
   <div class="section-label" data-num="03 —"><span>Project</span></div>
   <div class="project-card">
@@ -605,8 +581,6 @@
 </section>
 
 <div class="section-divider"></div>
-
-<!-- ACHIEVEMENTS -->
 <section id="achievements">
   <div class="section-label" data-num="04 —"><span>Achievements</span></div>
   <div class="achievements-list">
@@ -648,7 +622,6 @@
   </div>
 </section>
 
-<!-- CONTACT -->
 <div class="contact-section" id="contact">
   <div class="contact-inner">
     <h2>Let's connect</h2>
